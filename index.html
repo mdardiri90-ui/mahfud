@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joyonegoro Fun Run - Jersey Resmi</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">🏃‍♂️</div>
+    <h1>Joyonegoro Fun Run</h1>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <h2>Jersey Resmi Joyonegoro Fun Run</h2>
+  </section>
+
+  <!-- Deskripsi -->
+  <section class="deskripsi">
+    <p>Dapatkan jersey resmi kami dengan kualitas premium dan desain eksklusif.</p>
+    <p>Pilih ukuran dan lakukan pembelian dengan mudah melalui website ini.</p>
+  </section>
+
+  <!-- Produk -->
+  <section class="produk">
+    <img src="https://via.placeholder.com/400x400.png?text=Mockup+Jersey" alt="Jersey Resmi">
+    <div class="info-produk">
+      <h3>Jersey Joyonegoro Fun Run</h3>
+      <p class="harga">Rp <span id="hargaSatuan">80000</span></p>
+      <label>Ukuran:</label>
+      <select id="ukuran">
+        <option>XS</option><option>S</option><option>M</option>
+        <option>L</option><option>XL</option><option>XXL</option>
+      </select>
+      <label>Jumlah:</label>
+      <input type="number" id="jumlah" value="1" min="1">
+      <p>Total: Rp <span id="totalHarga">80000</span></p>
+      <button id="beliBtn">Beli Sekarang</button>
+    </div>
+  </section>
+
+  <!-- Checkout -->
+  <section class="checkout hidden" id="checkout">
+    <h2>Checkout & Pembayaran</h2>
+    <form id="orderForm">
+      <label>Nama Lengkap</label>
+      <input type="text" name="nama" required>
+      
+      <label>Nomor WhatsApp</label>
+      <input type="text" name="whatsapp" required>
+      
+       <label>Alamat Lengkap:</label>
+	   <textarea name="alamat" id="alamat" rows="3" placeholder="Contoh: Dukuh Krajan RT 02/RW 03, Desa Sukamaju, Kec. Slahung, Kab. Ponorogo, Jawa Timur
+Atau: Jl. Melati No.10 RT 01/RW 02, Kel. Sukajadi, Kec. Cilandak, Jakarta Selatan, DKI Jakarta"></textarea>
+
+      <label>Metode Pembayaran</label>
+      <!-- Opsi pembayaran hanya Transfer Bank -->
+      <select name="metode" id="metode">
+        <option value="Transfer Bank">Transfer Bank</option>
+      </select>
+      
+      <div id="bankInfo"> <!-- Hapus class hidden karena ini akan selalu terlihat -->
+        <p>Transfer ke: <br>BRI a.n. Mahfud D<br>No. Rek: 8xxxxxxxx</p>
+        <button type="button" id="mobileBankingBtn">Buka Mobile Banking</button> <!-- Tombol baru -->
+        <label>Upload Bukti Transfer (Wajib)</label>
+        <input type="file" name="bukti" id="buktiTransfer" accept="image/jpeg,image/png,application/pdf" required /> <!-- Hanya JPG/PNG/PDF -->
+      </div>
+
+      <label>Ekspedisi</label>
+      <!-- Opsi ekspedisi hanya J&T dengan biaya rata-rata -->
+      <select name="ekspedisi" id="ekspedisi">
+        <option value="JNT - 18000">J&T (Rp18.000)</option>
+      </select>
+
+      <p>Total Bayar: Rp <span id="finalTotal">80000</span></p>
+      <input type="hidden" name="total" id="hiddenTotal">
+      
+      <button type="submit">Konfirmasi Pesanan</button>
+    </form>
+  </section>
+
+  <!-- Thank You -->
+  <section class="thankyou hidden" id="thankyou">
+    <h2>✅ Terima kasih!</h2>
+    <p>Pesanan jersey Anda berhasil dibuat.</p>
+    <p>Admin akan segera menghubungi via WhatsApp.</p>
+    <a href="https://wa.me/6281259527857" target="_blank" class="wa-btn">Hubungi Admin via WhatsApp</a>
+  </section>
+
+  <script src="https://apis.google.com/js/api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
